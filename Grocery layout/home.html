@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <style>
+
+      @import url('https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Lobster&family=Poly:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+      /*navbar */
+      body{
+        font-style:  "Nunito Sans";
+      }
+
+      .navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+}
+
+.logo img {
+    width: 120px;
+}
+
+.search-bar {
+    display: flex;
+    width: 50%;
+    background: #4CAF50;
+    padding: 10px 20px;
+    border-radius: 40px;
+    align-items: center;
+}
+
+.search-bar input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    background: none;
+    color: #fff;
+}
+
+.search-bar button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    color: white;
+}
+
+.register-btn {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.menu {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.menu a {
+    margin: 0 25px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+/* =======================
+   MEDIA QUERY (Responsive)
+   ======================= */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .search-bar {
+        width: 90%;
+    }
+
+    .register-btn {
+        width: 50%;
+        text-align: center;
+    }
+
+    .menu a {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo img {
+        width: 90px;
+    }
+
+    .search-bar input {
+        font-size: 16px;
+    }
+
+    .register-btn {
+        width: 80%;
+        font-size: 16px;
+    }
+}
+
+/* explore section*/
+.container{
+    background-image: url();
+}
+/* rating section*/
+.rating-section {
+    display: flex;
+    justify-content: flex-start;   
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.more {
+    width: 60px;
+    height: 60px;
+    background: #D99A00;        
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: -15px;
+}
+
+.rating-text h3 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.rating-text p {
+    margin: 0;
+    font-size: 14px;
+    color: gray;
+}
+@media (max-width: 768px) {
+    .rating-section {
+        justify-content: center; /* Center on tablet */
+        flex-wrap: wrap;
+    }
+
+    .image-group img,
+    .more {
+        width: 50px;
+        height: 50px;
+        margin-left: -10px;
+    }
+
+    .rating-text h3 {
+        font-size: 18px;
+    }
+}
+
+/* ===========================
+   MOBILE (max 480px)
+   =========================== */
+@media (max-width: 480px) {
+    .rating-section {
+        flex-direction: column;   /* Stack vertically */
+        justify-content: center;
+        text-align: center;
+    }
+
+    .image-group {
+        justify-content: center;
+    }
+
+    .image-group img,
+    .more {
+        width: 45px;
+        height: 45px;
+        margin-left: -8px;
+    }
+
+    .rating-text h3 {
+        font-size: 16px;
+    }
+
+    .rating-text p {
+        font-size: 12px;
+    }
+}
+
+/* why choose us */
+.choose-us-heading{
+    font-size: 30px;
+    text-align: center;
+    gap:10px;
+    color: #F29B03;
+}
+.container-section{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    display:flex;
+    background:#fff;
+    width: 220px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* -------------------------- */
+/* Responsive Media Queries   */
+/* -------------------------- */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .container {
+        justify-content: center;
+    }
+    .card {
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+}
+
+/* gategories */
+.categorie-container{
+     display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+.categorie-heading{
+    font-size: 30px;
+    text-align: center;
+    padding:10px;
+    margin:10px;
+    color:#F29B03;
+
+}
+@media (max-width: 900px) {
+    .categorie-container {
+        justify-content: center;
+    }
+}
+
+/* deal section*/
+.deal-heading{
+    font-size: 30px;
+    text-align: center;
+    margin:30px;
+    color: #F29B03;
+}
+.deals-container{
+     display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+.para{
+    font-size: 25px;
+    padding:20px;
+    margin:20px;
+}
+.deal-btn{
+    font-size: 20x;
+    background-color: #4CAF50;
+    color:white;
+    border:1px solid;
+    border: none;
+    border-radius: 12px;
+    align-items: center;
+    padding:20px;
+    margin:20px;
+}
+@media (max-width: 900px) {
+    .deal-container {
+        justify-content: center;
+    }
+}
+
+/* featured-section*/
+.featured-heading{
+    font-size: 30px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding:30px;
+    margin:30px;
+    color:#D99A00;
+}
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+/* Card */
+.card {
+    background: #f5f5f5;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Image section */
+.image-box {
+    position: relative;
+}
+
+.image-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Discount badge */
+.discount {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #b6e400;
+    padding: 6px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+/* Heart icon */
+.heart {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 18px;
+    color: red;
+}
+
+/* Card content */
+.card-content {
+    padding: 20px;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title-row h4 {
+    color: green;
+}
+
+.rating {
+    color: gold;
+    font-weight: bold;
+}
+
+.name {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.weight {
+    color: gray;
+    font-size: 14px;
+}
+
+/* Bottom section */
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.add-btn {
+    border: 1px solid #333;
+    background: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ===================== */
+/* MEDIA QUERIES */
+/* ===================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 20px;
+    }
+}
+
+/* footer */
+.footer {
+    background: #f4a000;
+    padding: 40px 60px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+}
+
+.footer-box h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.footer-box p {
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.follow {
+    margin: 15px 0 10px;
+    font-weight: bold;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons span {
+    background: #000;
+    color: #fff;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Bottom */
+.footer-bottom {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ========================= */
+/* MEDIA QUERIES */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .footer {
+        padding: 30px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+/* FAQ card */
+.faq-item {
+    border: 1px solid #f1d9a7;
+    border-radius: 16px;
+    padding: 20px 25px;
+    margin-bottom: 30px;
+    background: #fff;
+}
+
+/* Question */
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 26px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Remove default arrow */
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Custom arrow */
+.faq-item summary::after {
+    content: "⌄";
+    font-size: 26px;
+    transition: transform 0.3s ease;
+}
+
+/* Rotate arrow when open */
+.faq-item[open] summary::after {
+    transform: rotate(180deg);
+}
+
+/* Answer */
+.faq-item p {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ========================= */
+/* MEDIA QUERIES */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .faq-item summary {
+        font-size: 22px;
+    }
+
+    .faq-item p {
+        font-size: 16px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    body {
+        padding: 20px;
+    }
+
+    .faq-item {
+        padding: 18px;
+    }
+
+    .faq-item summary {
+        font-size: 18px;
+    }
+
+    .faq-item p {
+        font-size: 15px;
+    }
+}
+    </style>
+
+
+</head>
+<body>
+    <!--Navbar creation-->
+
+    <header class="navbar">
+    <div class="logo">
+        <img src="images/f06d4fb4-1a3e-4229-b142-3185452f8a6a-removebg-preview 1.png" alt="Logo">
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search product category">
+        <button><span>&#128269;</span></button>
+    </div>
+
+    <button class="register-btn">Register</button>
+</header>
+
+<nav class="menu">
+    <a href="home.html">Home</a>
+    <a href="shopping.html">Shopping</a>
+    <a href="categories.html">Categories</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="contactus.html">Contact us</a>
+    <a href="aboutus.html">About us</a>
+</nav>
+
+<!--explore section-->
+<div class="container">
+    <img src="images/explore.jpg" altr="">
+
+ <!--rating section-->   
+</div>
+<div class="rating-section">
+    <img src="images/Group 452.png">
+    <div class="more">+</div>
+    
+<div class="rating-text">
+        <h3>4.9k Ratings+</h3>
+        <p>Trusted by 50k customers</p>
+    </div>
+</div>
+
+<!--why choose as page-->
+
+<section>
+ <h1 class="choose-us-heading">Why Choose Us!</h1>
+
+ <div class="container-section">
+
+
+ <div class="card">
+    <img src="images/ChatGPT Image Aug 18, 2025, 01_07_22 PM 1.png" alt="" width="25%">
+    <h3>Fresh & Handpicked</h3>
+</div>
+
+ <div class="card">
+        <img src="images/Man traveler walking in the city carry a suitcase… 1.png" alt="Delivery" width="25%">
+        <h3>Fast & Reliable Delivery</h3>
+    </div>
+
+    <div class="card">
+        <img src="images/Illustration_isometric_concept__Safety_of_online_-removebg-preview (1) 2.png" alt="Affordable" width="25%">
+        <h3>Affordable Prices</h3>
+    </div>
+
+    <div class="card">
+        <img src="images/58e00aaf-9d42-4a7f-a520-1d56226a063a-removebg-preview 1.png" alt="Variety" width="25%">
+        <h3>Wide Variety</h3>
+    </div>
+
+    <div class="card">
+        <img src="images/f7e828a3-1c78-4191-8c06-7fdc3a19940b-removebg-preview 1.png" alt="Quality" width="25%">
+        <h3>Quality & Trust</h3>
+    </div>
+ </div>
+
+</section>
+
+<!--categorie section-->
+
+<h1 class="categorie-heading">Categories</h1>
+
+<div class="categorie-container">
+
+<div>
+        <img src="images/Group 30670.png"alt="" width="20%">
+        <h3 class="cate-head">Vegetables</h3>
+    </div>
+
+    <div>
+    <img src="images/Group 30671.png" alt="" width="20%">
+        <h3 class="cate-head">Fresh fruits</h3>
+    </div>
+
+    <div>
+    <img src="images/Group 30672.png" alt="" width="20%">
+        <h3 class="cate-head">Milk & egg</h3>
+    </div>
+
+    <div>
+    <img src="images/Group 30673.png" alt="" width="20%">
+        <h3 class="cate-head">Dry fruits</h3>
+    </div>
+
+     <div>
+    <img src="images/Group 30674.png" alt="" width="20%">
+        <h3 class="cate-head">House hold</h3>
+    </div>
+</div>
+
+<!-- deal section-->
+ <section>
+
+    <h1 class="deal-heading">Deals flat 25% off </h1>
+
+    <div class="deals-container">
+        <div>
+            <img src="images/istockphoto-1015771620-612x612.png" alt="" width="50%">
+            <p class="para">Fresh vegetables have 25% OFF</p>
+            <button class="deal-btn">Shop Now</button>
+        </div>
+
+         <div>
+            <img src="images/istockphoto-1015771620-612x612-1.png" alt="" width="50%">
+            <p class="para">Fresh fruits have 25% OFF</p>
+            <button class="deal-btn">Shop Now</button>
+        </div>
+</div>
+ </section>
+
+ <!--Featured products-->
+ <h1 class="featured-heading">Featured Products</h1>
+ <section class="product-container">
+    
+
+    <!-- Card 1 -->
+    <div class="card">
+        <div class="image-box">
+            <span class="discount">20%<br>off</span>
+            <span class="heart">❤</span>
+            <img src="images/istockphoto-177385867-612x612-removebg-preview.png" alt="Strawberry">
+        </div>
+
+        <div class="card-content">
+            <div class="title-row">
+                <h4>Fruits</h4>
+                <span class="rating">★ 4.5</span>
+            </div>
+            <p class="name">Fresh Strawberry</p>
+            <p class="weight">500g</p>
+
+            <div class="bottom">
+                <span class="price">$56</span>
+                <button class="add-btn">Add 🛒</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <div class="image-box">
+            <span class="discount">20%<br>off</span>
+            <span class="heart">❤</span>
+            <img src="images/istockphoto-177385867-612x612-removebg-preview-1.png" alt="Vegetables">
+        </div>
+
+        <div class="card-content">
+            <div class="title-row">
+                <h4>Vegetables</h4>
+                <span class="rating">★ 4.5</span>
+            </div>
+            <p class="name">Fresh combo</p>
+            <p class="weight">500g</p>
+
+            <div class="bottom">
+                <span class="price">$56</span>
+                <button class="add-btn">Add 🛒</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <div class="image-box">
+            <span class="discount">20%<br>off</span>
+            <span class="heart">❤</span>
+            <img src="images/istockphoto-177385867-612x612-removebg-preview-2.png" alt="Lemon">
+        </div>
+
+        <div class="card-content">
+            <div class="title-row">
+                <h4>Fruits</h4>
+                <span class="rating">★ 4.5</span>
+            </div>
+            <p class="name">Fresh Lemon</p>
+            <p class="weight">500g</p>
+
+            <div class="bottom">
+                <span class="price">$56</span>
+                <button class="add-btn">Add 🛒</button>
+            </div>
+        </div>
+    </div>
+    
+
+</section>
+
+<!--FQA section-->
+<section class="faq-section">
+
+    <details class="faq-item" open>
+        <summary>
+            <span>1.) Do you offer free delivery?</span>
+        </summary>
+        <p>
+            Yes, we offer free standard delivery on all orders above ₹5,000.
+            Express and scheduled delivery options are also available at checkout.
+        </p>
+    </details>
+
+    <details class="faq-item" open>
+        <summary>
+            <span>2.) How long will it take to receive my order?</span>
+        </summary>
+        <p>
+            Delivery times vary based on your location and the product availability.
+            Most orders are delivered within 5–10 business days.
+            Custom-made items may take longer.
+        </p>
+    </details>
+
+     <details class="faq-item" open>
+        <summary>
+            <span>3.) Can I return or exchange grocery after purchase?</span>
+        </summary>
+        <p>
+           Yes, you can return eligible items within 7 days of delivery. Items must be unused and in original condition. 
+           Please check our Return Policy for details. 
+        </p>
+    </details>
+
+     <details class="faq-item" open>
+        <summary>
+            <span>4.) How can I contact customer support?</span></summary>
+        <p>
+           ou can reach us via live chat, email at support@furnishop.com, 
+           or call our helpline at 1800-123-4567 (Mon-Sat, 10 AM - 6 PM).
+        </p>
+    </details>
+
+
+
+
+
+</section>
+
+
+<!--footer section-->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Left section -->
+         <img src="images/1eac1217-55f9-47c9-b7c1-fb018280bd68 1.png" class="logo" alt="logo">
+        <div class="footer-box">
+            
+            <img src="images/f06d4fb4-1a3e-4229-b142-3185452f8a6a-removebg-preview 1.png">
+            <p class="follow">Follow Us On :</p>
+
+            <div class="social-icons">
+                <span>f</span>
+                <span>📷</span>
+                <span>💬</span>
+            </div>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-box">
+            <h3>Company</h3>
+            <ul>
+                <li>About us</li>
+                <li>Blog</li>
+                <li>Contact us</li>
+                <li>Career</li>
+            </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div class="footer-box">
+            <h3>Customer service</h3>
+            <ul>
+                <li>My Account</li>
+                <li>Track your order</li>
+                <li>Return</li>
+                <li>FAQ</li>
+            </ul>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-box">
+            <h3>Our information</h3>
+            <ul>
+                <li>Privacy</li>
+                <li>User terms & Conditions</li>
+                <li>Return Policy</li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-box">
+            <h3>Contact info</h3>
+            <p>123-456-789</p>
+            <p>example@gmail.com</p>
+            <p>72, north street</p>
+            <p>Mumbai-001</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 My market. All rights reserved.</p>
+        <p>Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+</body>
+</html>
